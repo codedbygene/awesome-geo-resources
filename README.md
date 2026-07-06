@@ -92,6 +92,7 @@ Popular AI search systems include:
 ## GEO Audit
 
 * GEO Audit Tools
+* [AnswerLens](https://app.sfdj.net/) - Audits the public evidence layer of B2B SaaS websites, including crawlable URLs, pricing, comparison pages, proof, metadata, and llms.txt, then turns gaps into a source-backed fix plan.
 * AI Visibility Checker
 * AI Citation Tracker
 
