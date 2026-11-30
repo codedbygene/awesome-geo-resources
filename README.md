@@ -285,12 +285,14 @@ Generate a comprehensive comparison page between Product A and Product B.
 * Reddit
 * Hacker News
 * Indie Hackers
+* [The GEO Community](https://thegeocommunity.com/) — Community for GEO practitioners with guided learning paths, technical guides, and AI search experiments.
 
 ## Newsletters
 
 * GEO News
 * AI Search News
 * SEO & AI Publications
+* [AI Search Signals Newsletter](https://www.linkedin.com/build-relation/newsletter-follow?entityUrn=7500000358623166464) — LinkedIn newsletter covering how AI search engines retrieve, rank, cite, and recommend sources.
 
 ---
 
